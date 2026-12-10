@@ -15,3 +15,8 @@ If every URL returns 200, print `DONE: <N>/<N> sites healthy` as the last line.
 
 ## Block condition
 If any URL is not 200, print `BLOCKED: <url> returned <code>` (first failing URL) as the last line.
+
+
+---
+**BLOCKED** (20261211_082001): https://launchmap.vercel.app/ returned 402 (Vercel DEPLOYMENT_DISABLED, likely a billing or plan limit that needs the account owner to resolve)
+(cost: $0.0189, turns: 5)
